@@ -16,7 +16,7 @@ function Register() {
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:5000/api/register", {
+      const response = await fetch("https://queueless-7mz3.onrender.com/api/register", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

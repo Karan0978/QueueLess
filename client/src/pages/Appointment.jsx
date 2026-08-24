@@ -39,7 +39,7 @@ function Appointment() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/appointments",
+        "https://queueless-7mz3.onrender.com/api/appointments",
         {
           method: "POST",
           headers: {

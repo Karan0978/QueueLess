@@ -33,7 +33,7 @@ function Queue() {
     async function fetchQueueData() {
       try {
         const servingResponse = await fetch(
-          "http://localhost:5000/api/appointments/serving"
+          "https://queueless-7mz3.onrender.com/api/appointments/serving"
         );
 
         const servingData = await servingResponse.json();
@@ -45,7 +45,7 @@ function Queue() {
         for (const appointment of appointments) {
           try {
             const positionResponse = await fetch(
-              `http://localhost:5000/api/appointments/position/${appointment._id}`
+              `https://queueless-7mz3.onrender.com/api/appointments/position/${appointment._id}`
             );
 
             const positionData = await positionResponse.json();

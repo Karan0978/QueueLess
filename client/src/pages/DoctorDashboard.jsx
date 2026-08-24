@@ -10,7 +10,7 @@ function DoctorDashboard() {
   async function fetchAppointments() {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/appointments"
+        "https://queueless-7mz3.onrender.com/api/appointments"
       );
 
       if (!response.ok) {
@@ -31,7 +31,7 @@ function DoctorDashboard() {
   async function fetchUpcomingAppointments() {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/appointments/upcoming"
+        "https://queueless-7mz3.onrender.com/api/appointments/upcoming"
       );
 
       if (!response.ok) {
@@ -56,7 +56,7 @@ function DoctorDashboard() {
       setMessage("");
 
       const response = await fetch(
-        "http://localhost:5000/api/appointments/next",
+        "https://queueless-7mz3.onrender.com/api/appointments/next",
         {
           method: "PUT",
         }
